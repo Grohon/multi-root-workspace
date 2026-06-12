@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Background folder (back) -->
+  <path d="M16 36 L16 104 L96 104 L96 44 L60 44 L52 36 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Background folder tab -->
+  <path d="M16 36 L52 36 L60 44 L16 44 Z" fill="#60a5fa"/>
+
+  <!-- Foreground folder (front) -->
+  <path d="M32 52 L32 116 L112 116 L112 60 L76 60 L68 52 Z" fill="#2563eb" stroke="#1e40af" stroke-width="2"/>
+  <!-- Foreground folder tab -->
+  <path d="M32 52 L68 52 L76 60 L32 60 Z" fill="#93c5fd"/>
+
+  <!-- Plus icon centered on front folder -->
+  <circle cx="72" cy="88" r="14" fill="#ffffff"/>
+  <rect x="70" y="78" width="4" height="20" rx="1.5" fill="#2563eb"/>
+  <rect x="62" y="86" width="20" height="4" rx="1.5" fill="#2563eb"/>
+</svg>

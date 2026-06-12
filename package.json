@@ -1,0 +1,60 @@
+{
+  "name": "multi-root-workspace",
+  "displayName": "Multi Root Workspace",
+  "description": "Quickly add and remove folders from the current VS Code workspace.",
+  "version": "1.0.1",
+  "publisher": "AbuFoysal",
+  "author": {
+    "name": "Abu Foysal"
+  },
+  "repository": "https://github.com/Grohon/multi-root-workspace.git",
+  "license": "MIT",
+  "icon": "icon.png",
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:multiRootWorkspace.addFolder",
+    "onCommand:multiRootWorkspace.removeFolder"
+  ],
+  "main": "./dist/extensions.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "multiRootWorkspace.addFolder",
+        "title": "Add Folder to Workspace"
+      },
+      {
+        "command": "multiRootWorkspace.removeFolder",
+        "title": "Remove Folder from Workspace"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "multiRootWorkspace.addFolder",
+          "group": "navigation",
+          "when": "explorerResourceIsFolder && !explorerResourceIsRoot"
+        },
+        {
+          "command": "multiRootWorkspace.removeFolder",
+          "group": "navigation",
+          "when": "explorerResourceIsFolder && explorerResourceIsRoot"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.100.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@vscode/vsce": "^3.0.0"
+  }
+}
